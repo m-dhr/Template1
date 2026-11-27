@@ -1,0 +1,159 @@
+
+<!--
+HTML is a markup language used for creating webpages. It stands for Hypertext Markup Language. 
+HTML is used to structure the content on the webpage. It consists of various elements and tags 
+that define the different parts of a webpage.
+1) <element> - It is used to define an HTML element. It consists of a start tag, content, and an end tag.
+2) <tag> - It is used to define the start and end of an HTML element
+Note: Element and Tag are the same but the difference is that element is a complete structure 
+and tag is a part of an element
+
+.) <element> -- opening tag
+.) </element> -- closing tag
+.) <element/> -- self closing tag
+
+Semantic elements are used for providing information in developers understanding purpose
+We have: div,section,header,footer,nav etc.
+
+Image tag -- Used to display an image on a webpage. It is an inline element
+In image we have 2 attributes which are:
+src - source
+alt - alternative
+Syntax: <img src=""alt=""/>
+
+--)Div tag -- Used to create a container for other elements. It is a block level element
+Syntax: <div> </div>
+--) Div class -- Used to create a container for other elements with a specific class name. 
+It is a block level element
+Syntax: <div class=""> </div>
+
+Heading tags -- Heading tags are used to create headings in a webpage
+We have 6 tags which are <h1> to <h6> 
+In desending order size decreases
+
+Paragraph -- Used to create a paragraph of text. It is a block level element
+Syntax: <p> </p>
+
+Anchor tag -- Used to create a link to another page or website. It is an inline element
+In anchor we have 2 attributes which are:
+href - hyperlink reference
+target - target attribute specifies where to open the linked document
+Syntax: <a href="" target="_blank/self"> </a>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" 
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+     crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Document</title>
+</head>
+<body>
+    <div class="navigation">
+        <div class="user-info">
+            <img src="https://images.vetster.com/Outside_Kitten_4bdb5d258b.jpg" width=15% alt="logo_image"/>
+            <h1>Manaswini</h1>
+            <p>Web Developer|Student</p>
+        </div>
+        <div class="nav-links">
+            <a href="">About Me</a>
+            <a href="">Education</a>
+            <a href="">Achievements</a>
+            <a href="">Projects</a>
+            <a href="">Contact</a>
+        </div>
+    </div>
+    <div class="about-container">
+        <div>
+            <h1>Hi, I am Manu</h1>
+            <h2>I build simple and clean websites</h2>
+            <p>I am a web developer student who loves to build a responsive web page</p>
+            <button>
+                <a href="">View Projects</a>
+            </button>
+            <button>
+                <a href="">Download CV</a>
+            </button>
+        </div>
+        <img src="./WhatsApp Image 2026-11-22 at 7.00.35 PM.jpeg" width=15% alt="logo_image"/>
+    </div>
+     <hr/>
+    <div class="achievements-container">
+        <h1>Achievements</h1>
+        <ul>
+            <li>Fundamentals</li>
+            <li>Problem Solving</li>
+            <li>Projects</li>
+            <li>Learning</li>
+        </ul>
+    </div>
+    <hr/>
+
+    <div class="educational-container">
+        <h1>Education</h1>
+        <table border="1px" style="border-collapse: collapse;">
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+                <td>Btech</td>
+                <td>PVPSIT</td>
+                <td>2026</td>
+                <td>Vijayawada</td>
+            </tr>
+            <tr>
+                <td>Inter</td>
+                <td>Narayana</td>
+                <td>2022</td>
+                <td>Vijayawada</td>
+            </tr>
+        </table>
+    </div>
+    <hr/>
+
+    <div class="project-container">
+        <h1>Project</h1>
+        <div class="card">
+            <img src="" alt="portfolio"/>
+            <h3>1.Portfolio Website</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <a href="">View Projects</a>
+        </div>
+        <div class="card">
+            <img src="" alt="Student Application form"/>
+            <h3>2.Student Application form</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <a href="">View Projects</a>
+        </div>
+        <div class="card">
+            <img src="" alt="Calculator"/>
+            <h3>3.Calculator</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <a href="">View Projects</a>
+        </div>
+    </div>
+    <hr/>
+    <div class="contact-container">
+        <h1>Contact</h1>
+        <div>
+            <i class="fa-solid fa-envelope"></i>Email: <a href="">manu.dhr07@gmail.com</a>
+        </div>
+        <div>
+            <i class="fa-brands fa-github"></i>Github: <a href="">https://www.github.com</a>
+        </div>
+        <div>
+            <i class="fa-solid fa-globe"></i>Website: <a href="">https://www.placements.codegnan.com</a>
+        </div>
+        <div>
+            <i class="fa-solid fa-location-pin"></i>Location:Vijayawada,India
+        </div>
+    </div>
+
+</body>
+</html>
